@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(251, 197, 230);
+    color: aliceblue;
+}
+
+img {
+    width: 300px;
+    height: auto;
+}
+
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    font-size: o.9em;
+}
+
+.subparrafo{
+    font-size: 1.2em;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#final {
+    color:  rgb(251, 78, 170);
+}
